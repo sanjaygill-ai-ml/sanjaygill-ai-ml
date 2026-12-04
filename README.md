@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./p-hero.svg" alt="Sanjay Gill — Full Stack Developer, MLOps Engineer, Data Science and Deep Learning" width="100%"/>
+<img src="./p-hero.svg" alt="Sanjay Anuragi — Full Stack Developer, MLOps Engineer, Data Science and Deep Learning" width="100%"/>
 
 [**🌐 Portfolio**](https://sanjay-gill-portfolio.onrender.com/) &nbsp;•&nbsp; [**✉️ Email**](mailto:sanjaygill1410@gmail.com) &nbsp;•&nbsp; [**📂 Repositories**](https://github.com/sanjaygill-ai-ml?tab=repositories)
 
