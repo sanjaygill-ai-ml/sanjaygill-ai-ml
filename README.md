@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-hero.svg" alt="Sanjay Anuragi - Full Stack Developer, MLOps Engineer, Data Science and Deep Learning" width="100%" />
+<img src="p-hero.svg" alt="Sanjay Anuragi - Full Stack Developer, MLOps Engineer, Data Science and Deep Learning" width="100%" />
 
 <a href="YOUR_PORTFOLIO_URL"><b>Portfolio</b></a> &nbsp;•&nbsp;
 <a href="mailto:sanjaygill1410@gmail.com"><b>Email</b></a> &nbsp;•&nbsp;
 <a href="https://github.com/sanjaygill-ai-ml?tab=repositories"><b>Repositories</b></a>
 
-<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-line.svg" alt="" width="100%" />
+<img src="p-line.svg" alt="" width="100%" />
 
 </div>
 
@@ -18,7 +18,7 @@ Alongside my studies I work as a **Business Analyst in an aviation department**,
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-facts.svg" alt="13 public repositories, 1 year as Business Analyst, 16 tools, final year BCA" width="100%" />
+<img src="p-facts.svg" alt="13 public repositories, 1 year as Business Analyst, 16 tools, final year BCA" width="100%" />
 
 </div>
 
@@ -33,7 +33,7 @@ Alongside my studies I work as a **Business Analyst in an aviation department**,
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-skills.svg" alt="Skills: Python, PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph, FastAPI, React, Node.js, Docker, DVC, Git" width="100%" />
+<img src="p-skills.svg" alt="Skills: Python, PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph, FastAPI, React, Node.js, Docker, DVC, Git" width="100%" />
 
 </div>
 
@@ -41,7 +41,7 @@ Alongside my studies I work as a **Business Analyst in an aviation department**,
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-projects.svg" alt="Six featured projects" width="100%" />
+<img src="p-projects.svg" alt="Six featured projects" width="100%" />
 
 </div>
 
@@ -64,7 +64,7 @@ Alongside my studies I work as a **Business Analyst in an aviation department**,
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-footer.svg" alt="Thanks for visiting - Sanjay Anuragi" width="100%" />
+<img src="p-footer.svg" alt="Thanks for visiting - Sanjay Anuragi" width="100%" />
 
 **Let's connect:** [Portfolio](YOUR_PORTFOLIO_URL) • [Email](mailto:sanjaygill1410@gmail.com) • [GitHub](https://github.com/sanjaygill-ai-ml)
 
