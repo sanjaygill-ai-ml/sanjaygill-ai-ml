@@ -1,74 +1,61 @@
 <div align="center">
 
-<img src="./anim-hero.svg" alt="Sanjay Gill — Full Stack Developer, MLOps Engineer, Deep Learning Enthusiast" width="100%"/>
+<img src="./p-hero.svg" alt="Sanjay Gill — Full Stack Developer, MLOps Engineer, Data Science and Deep Learning" width="100%"/>
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Live-22d3ee?style=for-the-badge&labelColor=0d1117)](https://sanjay-gill-portfolio.onrender.com/)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:sanjaygill1410@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-sanjaygill--ai--ml-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/sanjaygill-ai-ml)
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/YOUR-ID) -->
-
-<img src="./anim-divider.svg" width="100%" alt=""/>
+[**🌐 Portfolio**](https://sanjay-gill-portfolio.onrender.com/) &nbsp;•&nbsp; [**✉️ Email**](mailto:sanjaygill1410@gmail.com) &nbsp;•&nbsp; [**📂 Repositories**](https://github.com/sanjaygill-ai-ml?tab=repositories)
 
 </div>
 
-<div align="center">
+<img src="./p-line.svg" width="100%" alt=""/>
 
-### 👋 A quick intro
+## About
 
-<img src="./anim-about.svg" alt="Terminal intro: BCA student, Data Science, ML and Deep Learning, currently learning LangGraph, Google ADK and PyTorch" width="100%"/>
+I'm a final-year BCA student who enjoys turning messy data into products people can actually use. I build on both sides of a project: the **ML side** (scikit-learn, PyTorch, MLOps with Docker and DVC) and the **full-stack side** (FastAPI, React, Node.js).
 
-<img src="./anim-divider.svg" width="100%" alt=""/>
+Alongside my studies I work as a **Business Analyst in an aviation department**, preparing reports, MIS documentation and dashboards for management. That work taught me to care about clean data and clear outputs.
 
-### ⚡ Tech Arsenal
+| | |
+|:--|:--|
+| 🌱 **Learning** | LangGraph, Google ADK, PyTorch and deep learning |
+| 🔨 **Building** | MLOps pipelines, AI agents, full-stack AI apps |
+| 🎓 **Education** | Final-year BCA, A-Level certified |
+| 💬 **Ask me about** | Python, ML pipelines, FastAPI, data analysis |
 
-<img src="./anim-stack.svg" alt="Python, PyTorch, TensorFlow, Scikit-learn, Pandas, LangChain, LangGraph, FastAPI, React, Node.js, Docker, DVC, Git, GitHub Actions" width="100%"/>
+## Skills
 
-<img src="./anim-divider.svg" width="100%" alt=""/>
+<img src="./p-skills.svg" alt="Skills: Python, PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph, FastAPI, React, Node.js, Docker, DVC, Git" width="100%"/>
 
-### 🚀 Featured Builds
+| Area | Tools |
+|:--|:--|
+| **Languages** | `Python` `JavaScript` `SQL` `HTML/CSS` |
+| **ML & Data** | `PyTorch` `TensorFlow` `scikit-learn` `Pandas` `NumPy` |
+| **GenAI & Agents** | `LangChain` `LangGraph` `Google ADK` |
+| **Backend & Web** | `FastAPI` `Node.js` `Express` `React` `Tailwind` |
+| **MLOps & Tools** | `Docker` `DVC` `Git` `GitHub Actions` |
+| **Databases** | `MySQL` `PostgreSQL` `Supabase` |
 
-<img src="./anim-projects.svg" alt="Featured projects" width="100%"/>
+## Featured Projects
 
-</div>
-
-<br/>
-
-| Project | Stack | Link |
+| Project | What it does | Tech |
 |:--|:--|:--|
-| 🤖 **AutoML-MLOps-Platform** | AutoML · MLOps · Python | [Repo](https://github.com/sanjaygill-ai-ml/-AutoML-MLOps-Platform) |
-| 🧠 **DeepResearch-AI-Agents** | LangChain · CrewAI · AutoGen · LangGraph · RAG | [Repo](https://github.com/sanjaygill-ai-ml/DeepResearch-AI-Agents) |
-| 💚 **Mental-Health-Score-Predictor_MLops** | Random Forest · FastAPI · HTML/CSS/JS | [Repo](https://github.com/sanjaygill-ai-ml/Mental-Health-Score-Predictor_MLops) |
-| 📸 **SnapShort-AI-Attendance-APP-** | Python · Streamlit · Supabase | [Repo](https://github.com/sanjaygill-ai-ml/SnapShort-AI-Attendance-APP-) |
-| 🎨 **AI-Based-Neural-Style-Transfer-NST-** | Deep Learning · CNN | [Repo](https://github.com/sanjaygill-ai-ml/AI-Based-Neural-Style-Transfer-NST-) |
-| 😊 **Emotion-Classification-NLP-with-DL-Project** | NLP · Deep Learning · FastAPI | [Repo](https://github.com/sanjaygill-ai-ml/Emotion-Classification-NLP-with-DL-Project) |
+| [**AutoML-MLOps-Platform**](https://github.com/sanjaygill-ai-ml/-AutoML-MLOps-Platform) | End-to-end AutoML + MLOps platform covering the full ML lifecycle | `Python` `MLOps` |
+| [**DeepResearch-AI-Agents**](https://github.com/sanjaygill-ai-ml/DeepResearch-AI-Agents) | Multi-agent research system with retrieval-augmented generation | `LangChain` `CrewAI` `LangGraph` `RAG` |
+| [**Mental-Health-Score-Predictor**](https://github.com/sanjaygill-ai-ml/Mental-Health-Score-Predictor_MLops) | Random Forest model (R² ≈ 0.88) served through FastAPI with a custom frontend | `scikit-learn` `FastAPI` |
+| [**SnapShort-AI-Attendance-APP**](https://github.com/sanjaygill-ai-ml/SnapShort-AI-Attendance-APP-) | AI attendance app with teacher login and a cloud database | `Python` `Streamlit` `Supabase` |
+| [**Neural-Style-Transfer**](https://github.com/sanjaygill-ai-ml/AI-Based-Neural-Style-Transfer-NST-) | Blends a photo's content with an artwork's style using CNNs | `Deep Learning` `CNN` |
+| [**Emotion-Classification-NLP**](https://github.com/sanjaygill-ai-ml/Emotion-Classification-NLP-with-DL-Project) | Detects emotions in text with NLP and deep learning | `NLP` `FastAPI` |
+
+## Experience
+
+**Business Analyst, Aviation Department** &nbsp;·&nbsp; 1 year, present
+- Analyse operational and business data to support decision-making
+- Prepare reports, MIS documentation and dashboards for management review
+- Coordinate with cross-functional teams to streamline data-driven processes
+
+<img src="./p-line.svg" width="100%" alt=""/>
 
 <div align="center">
 
-<img src="./anim-divider.svg" width="100%" alt=""/>
-
-### 🐍 Contribution Snake
-
-<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/output/github-snake-dark.svg" alt="Contribution snake animation" width="100%"/>
-
-<sub>Needs the <code>snake.yml</code> workflow (see setup notes). Delete this block if you skip it.</sub>
-
-<img src="./anim-divider.svg" width="100%" alt=""/>
-
-### 🎯 Currently
-
-| 🌱 Learning | 🔨 Building | 🎓 Studying |
-|:-:|:-:|:-:|
-| LangGraph · Google ADK | MLOps pipelines & AI agents | Final-year BCA |
-| PyTorch · Deep Learning | Full-stack AI apps (FastAPI + React) | Data Science & ML |
-
-<br/>
-
-> *"Raw data is just noise until a model gives it meaning."*
-
-⭐ **Like what you see? Star a repo or say hi!** ⭐
-
-<img src="./anim-footer.svg" width="100%" alt=""/>
+**Let's connect:** [Portfolio](https://sanjay-gill-portfolio.onrender.com/) &nbsp;•&nbsp; [Email](mailto:sanjaygill1410@gmail.com) &nbsp;•&nbsp; [GitHub](https://github.com/sanjaygill-ai-ml)
 
 </div>
