@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="./p-hero.svg" alt="Sanjay Anuragi — Full Stack Developer, MLOps Engineer, Data Science and Deep Learning" width="100%"/>
+<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-hero.svg" alt="Sanjay Anuragi - Full Stack Developer, MLOps Engineer, Data Science and Deep Learning" width="100%" />
 
-[**🌐 Portfolio**](https://sanjay-gill-portfolio.onrender.com/) &nbsp;•&nbsp; [**✉️ Email**](mailto:sanjaygill1410@gmail.com) &nbsp;•&nbsp; [**📂 Repositories**](https://github.com/sanjaygill-ai-ml?tab=repositories)
+<a href="YOUR_PORTFOLIO_URL"><b>Portfolio</b></a> &nbsp;•&nbsp;
+<a href="mailto:sanjaygill1410@gmail.com"><b>Email</b></a> &nbsp;•&nbsp;
+<a href="https://github.com/sanjaygill-ai-ml?tab=repositories"><b>Repositories</b></a>
+
+<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-line.svg" alt="" width="100%" />
 
 </div>
-
-<img src="./p-line.svg" width="100%" alt=""/>
 
 ## About
 
@@ -14,8 +16,14 @@ I'm a final-year BCA student who enjoys turning messy data into products people 
 
 Alongside my studies I work as a **Business Analyst in an aviation department**, preparing reports, MIS documentation and dashboards for management. That work taught me to care about clean data and clear outputs.
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-facts.svg" alt="13 public repositories, 1 year as Business Analyst, 16 tools, final year BCA" width="100%" />
+
+</div>
+
 | | |
-|:--|:--|
+|---|---|
 | 🌱 **Learning** | LangGraph, Google ADK, PyTorch and deep learning |
 | 🔨 **Building** | MLOps pipelines, AI agents, full-stack AI apps |
 | 🎓 **Education** | Final-year BCA, A-Level certified |
@@ -23,39 +31,41 @@ Alongside my studies I work as a **Business Analyst in an aviation department**,
 
 ## Skills
 
-<img src="./p-skills.svg" alt="Skills: Python, PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph, FastAPI, React, Node.js, Docker, DVC, Git" width="100%"/>
+<div align="center">
 
-| Area | Tools |
-|:--|:--|
-| **Languages** | `Python` `JavaScript` `SQL` `HTML/CSS` |
-| **ML & Data** | `PyTorch` `TensorFlow` `scikit-learn` `Pandas` `NumPy` |
-| **GenAI & Agents** | `LangChain` `LangGraph` `Google ADK` |
-| **Backend & Web** | `FastAPI` `Node.js` `Express` `React` `Tailwind` |
-| **MLOps & Tools** | `Docker` `DVC` `Git` `GitHub Actions` |
-| **Databases** | `MySQL` `PostgreSQL` `Supabase` |
+<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-skills.svg" alt="Skills: Python, PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph, FastAPI, React, Node.js, Docker, DVC, Git" width="100%" />
+
+</div>
 
 ## Featured Projects
 
-| Project | What it does | Tech |
-|:--|:--|:--|
-| [**AutoML-MLOps-Platform**](https://github.com/sanjaygill-ai-ml/-AutoML-MLOps-Platform) | End-to-end AutoML + MLOps platform covering the full ML lifecycle | `Python` `MLOps` |
-| [**DeepResearch-AI-Agents**](https://github.com/sanjaygill-ai-ml/DeepResearch-AI-Agents) | Multi-agent research system with retrieval-augmented generation | `LangChain` `CrewAI` `LangGraph` `RAG` |
-| [**Mental-Health-Score-Predictor**](https://github.com/sanjaygill-ai-ml/Mental-Health-Score-Predictor_MLops) | Random Forest model (R² ≈ 0.88) served through FastAPI with a custom frontend | `scikit-learn` `FastAPI` |
-| [**SnapShort-AI-Attendance-APP**](https://github.com/sanjaygill-ai-ml/SnapShort-AI-Attendance-APP-) | AI attendance app with teacher login and a cloud database | `Python` `Streamlit` `Supabase` |
-| [**Neural-Style-Transfer**](https://github.com/sanjaygill-ai-ml/AI-Based-Neural-Style-Transfer-NST-) | Blends a photo's content with an artwork's style using CNNs | `Deep Learning` `CNN` |
-| [**Emotion-Classification-NLP**](https://github.com/sanjaygill-ai-ml/Emotion-Classification-NLP-with-DL-Project) | Detects emotions in text with NLP and deep learning | `NLP` `FastAPI` |
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-projects.svg" alt="Six featured projects" width="100%" />
+
+</div>
+
+<p align="center">
+  <a href="https://github.com/sanjaygill-ai-ml/AutoML-MLOps-Platform">AutoML-MLOps-Platform</a> ·
+  <a href="https://github.com/sanjaygill-ai-ml/DeepResearch-AI-Agents">DeepResearch-AI-Agents</a> ·
+  <a href="https://github.com/sanjaygill-ai-ml/Mental-Health-Score-Predictor">Mental-Health-Score-Predictor</a><br/>
+  <a href="https://github.com/sanjaygill-ai-ml/SnapShort-AI-Attendance-APP">SnapShort-AI-Attendance-APP</a> ·
+  <a href="https://github.com/sanjaygill-ai-ml/Neural-Style-Transfer">Neural-Style-Transfer</a> ·
+  <a href="https://github.com/sanjaygill-ai-ml/Emotion-Classification-NLP">Emotion-Classification-NLP</a>
+</p>
 
 ## Experience
 
-**Business Analyst, Aviation Department** &nbsp;·&nbsp; 1 year, present
+**Business Analyst, Aviation Department** · 1 year, present
+
 - Analyse operational and business data to support decision-making
 - Prepare reports, MIS documentation and dashboards for management review
 - Coordinate with cross-functional teams to streamline data-driven processes
 
-<img src="./p-line.svg" width="100%" alt=""/>
-
 <div align="center">
 
-**Let's connect:** [Portfolio](https://sanjay-gill-portfolio.onrender.com/) &nbsp;•&nbsp; [Email](mailto:sanjaygill1410@gmail.com) &nbsp;•&nbsp; [GitHub](https://github.com/sanjaygill-ai-ml)
+<img src="https://raw.githubusercontent.com/sanjaygill-ai-ml/sanjaygill-ai-ml/main/p-footer.svg" alt="Thanks for visiting - Sanjay Anuragi" width="100%" />
+
+**Let's connect:** [Portfolio](YOUR_PORTFOLIO_URL) • [Email](mailto:sanjaygill1410@gmail.com) • [GitHub](https://github.com/sanjaygill-ai-ml)
 
 </div>
